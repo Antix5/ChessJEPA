@@ -8,4 +8,4 @@ Output `scores` is float32 `[2, 2]`, raw readings for the side to move and the o
 
 This is a small, weak experimental model with unreliable mate-distance calibration. It makes no search beyond enumerating legal successors. Its local handicap-ladder result is documented in episode one. No browser game result should be treated as a calibrated public rating.
 
-The ONNX conversion uses frozen FP32 parameters. CPU parity is checked across candidate lists of different lengths. Browser parity uses supplied held-out fixtures. Model SHA256 and conversion details are recorded in `evidence/manifest.json`.
+The ONNX conversion uses frozen FP32 parameters. CPU parity is checked across candidate lists of different lengths. Browser parity uses supplied fixed reference fixtures. Model SHA256 and conversion details are recorded in `evidence/manifest.json`.
