@@ -1,0 +1,39 @@
+{
+  "model": "episode-two",
+  "inspected_update": 3101,
+  "checkpoint_sha256": "98cb934ad13a21d9f14df2ecdf29c8f800896be1d031dc46d1d5c547ddf6a4bf",
+  "boards": 384,
+  "camp_views": 768,
+  "sampling_seed": 43491,
+  "top_two_variance": 0.9355,
+  "third_variance": 0.057,
+  "fourth_variance": 0.0055,
+  "probe_variance_share": [
+    0.1857,
+    0.4402,
+    0.3692
+  ],
+  "probe_pc3_pc4_squared_norm_share": 0.9217,
+  "castling_pc_variance_explained": [
+    0.9968,
+    0.9938
+  ],
+  "mean_absolute_castling_probe_change": 1.54,
+  "castling_control_boards": 161,
+  "turn_vector_norm": 0.21348454,
+  "reversals": {
+    "old": [
+      54,
+      54
+    ],
+    "old_without_turn_vector": [
+      23,
+      28
+    ],
+    "pilot": [
+      13,
+      9
+    ]
+  },
+  "comparison_game_plies": 56
+}

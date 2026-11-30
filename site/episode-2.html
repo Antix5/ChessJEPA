@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Following a game through latent space · ChessJEPA</title><link rel="stylesheet" href="./style.css"></head><body><header><a class="brand" href="./index.html">ChessJEPA</a><nav aria-label="Main"><a href="./index.html#episodes">Journal</a><a href="./play.html">Play the model</a></nav></header><main class="article"><a class="back" href="./index.html#episodes">← All episodes</a><p class="eyebrow">Episode 2 · 30 November 2026</p><h1>Following a game through latent space</h1>
+<p>What changes in the model&#39;s representation when a real game advances by one move?</p>
+<p>A second representation experiment added full castling-right and history features, a penalty against concentration in a few directions, more varied batches, and exact endgame examples. It retained joint mate supervision. The inspection here uses its stopped update-3,101 weights. This is a different model from the first episode&#39;s playable update-1,750 model.</p>
+<h2>Drawing 128 numbers</h2>
+<p>Principal component analysis, or PCA, finds directions along which a set of representations varies most. Plotting the first two gives a view of the largest changes. It leaves out 126 other directions.</p>
+<p>We sampled 384 held-out boards, one per eligible validation game, and encoded both players&#39; views. The same PCA frame was fitted to all 768 representations. In that sample, the first two directions contained 93.55% of variation.</p>
+<p>Castling rights explained nearly all variation within each of those two directions, 99.68% and 99.38%. Castling rights mean whether a player still has permission to castle. Moving a king or the relevant rook can remove that permission even if the player never castles.</p>
+<h2>The probe reads smaller directions</h2>
+<p>The mate probe is a weighted sum, written as wᵀz. A direction can vary only slightly and still matter greatly if the probe gives it a large weight.</p>
+<table>
+<thead>
+<tr>
+<th>PCA directions</th>
+<th align="right">Share of representation variation</th>
+<th align="right">Share of raw mate-probe variation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>First two</td>
+<td align="right">93.55%</td>
+<td align="right">18.57%</td>
+</tr>
+<tr>
+<td>Third</td>
+<td align="right">5.70%</td>
+<td align="right">44.02%</td>
+</tr>
+<tr>
+<td>Fourth</td>
+<td align="right">0.55%</td>
+<td align="right">36.92%</td>
+</tr>
+</tbody></table>
+<p>The third and fourth directions contain 92.17% of squared probe weight. The first two directions on the chart therefore do not show everything the probe reads. The signs of PCA axes are arbitrary.</p>
+<p><img src="./assets/mate-plane-paths.png" alt="Paths in the plane read strongly by the mate probe"></p>
+<p>The figure follows fixed White and Black perspectives through games. It uses the reference sample&#39;s third and fourth directions. A drawn Stockfish selfplay game lasts 124 plies. A recorded held-out game ends in Black checkmating after 56 plies. A ply is one player&#39;s move.</p>
+<p><img src="./assets/probe-vector.png" alt="The shared mate probe projected onto the sampled latent directions"></p>
+<h2>Why the old path zigzags</h2>
+<p>The encoder contains a learned vector added when it is the queried player&#39;s opponent&#39;s turn. The old vector&#39;s norm was 0.2135. We replayed the same 56-ply game and compared the direction of each latent step with the next. A negative dot product counts a reversal.</p>
+<table>
+<thead>
+<tr>
+<th>Frozen encoder intervention</th>
+<th align="right">White reversals out of 55</th>
+<th align="right">Black reversals out of 55</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ordinary turn signal</td>
+<td align="right">54</td>
+<td align="right">54</td>
+</tr>
+<tr>
+<td>Turn signal switched off</td>
+<td align="right">23</td>
+<td align="right">28</td>
+</tr>
+</tbody></table>
+<p>Changing this one input contribution removes much of the alternating motion. That identifies a mechanism for the jitter on this game. The idea that a shallow mate probe caused this behavior remains a hypothesis, because the mate losses and turn input were learned together.</p>
+<h2>What castling tells us</h2>
+<p>Removing rights while holding pieces fixed changed the old model&#39;s raw mate estimate by 1.54 predicted plies on average across 161 sampled boards with rights. This measures sensitivity of the network. True distance to mate was not calculated for those altered positions.</p>
+<p>Our next question was whether the representation would change if successor prediction and regularization learned the encoder on their own. A later deep mate probe could then be trained on frozen representations.</p>
+<p><a href="./evidence/geometry.json">Numerical inspection record</a></p>
+<nav class="episode-nav"><a href="./episode-1.html">← Previous episode</a><a href="./episode-3.html">Next episode →</a></nav></main><footer>ChessJEPA · A research journal · November 2026</footer></body></html>

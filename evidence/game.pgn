@@ -1,0 +1,20 @@
+[Event "Rated Classical game"]
+[Site "https://lichess.org/vcjk66t6"]
+[Date "????.??.??"]
+[Round "?"]
+[White "kukukuruku"]
+[Black "meberlioz"]
+[Result "0-1"]
+[UTCDate "2013.01.31"]
+[UTCTime "23:00:21"]
+[WhiteElo "1567"]
+[BlackElo "1657"]
+[WhiteRatingDiff "-8"]
+[BlackRatingDiff "+9"]
+[ECO "D30"]
+[Opening "Queen's Gambit Declined"]
+[TimeControl "660+11"]
+[Termination "Normal"]
+
+1. d4 d5 2. c4 e6 3. c5 Nf6 4. Bg5 Be7 5. Bxf6 Bxf6 6. e3 Nc6 7. Bb5 Bd7 8. Bxc6 Bxc6 9. a4 O-O 10. b4 e5 11. b5 Bd7 12. Nf3 Bg4 13. h3 Bxf3 14. Qxf3 exd4 15. exd4 Bxd4 16. Nc3 Re8+ 17. Kf1 Bxc5 18. Nxd5 Bd4 19. Rd1 Bb6 20. Nf6+ Qxf6 21. Qxb7 Qb2 22. Qf3 Rad8 23. g3 Rxd1+ 24. Kg2 Rxh1 25. Kxh1 Bxf2 26. g4 Re1+ 27. Kg2 Bh4+ 28. Qf2 Qxf2# 0-1
+
