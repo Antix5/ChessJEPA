@@ -1,6 +1,8 @@
-node_modules/
-dist/
-test-results/
-playwright-report/
 .DS_Store
-site/public/evidence/
+__pycache__/
+*.aux
+*.log
+*.toc
+*.out
+*.xdv
+*.synctex.gz

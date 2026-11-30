@@ -1,5 +1,4 @@
 {
-  "episode_one_frozen_encoder_sha256": "07a2e2380a6ac9fca2aefaa531175e052bbea25c8199b096522baa242eb50deb",
   "onnx_export": {
     "opset": 18,
     "precision": "float32",
@@ -8,20 +7,20 @@
   },
   "files": {
     "evidence/README.md": {
-      "bytes": 2189,
-      "sha256": "981e62871a7592c1dc1dbe2328fdef58b9522d8f45cb955ec010766762f808ed"
+      "bytes": 679,
+      "sha256": "8c3d2392b27fcaac42faee174088e27d3f8709b682e60798290b53b3a5a50bcc"
     },
     "evidence/browser-parity.json": {
       "bytes": 8511,
       "sha256": "dd9258a2544ad7c7e13a9cccc2694fe131a34bd7d7414dafdf765a87dc3dbafc"
     },
-    "evidence/episode-one.json": {
-      "bytes": 2893,
-      "sha256": "4cca00f9b7e3ab489a6ee58401763b0a0f132c8d8a47ff894e967f9baf27a015"
+    "evidence/chapter-one.json": {
+      "bytes": 3538,
+      "sha256": "18edc2eb575ca63619090c8e460b6f5132eca5a7225d8024142596b39eb18f3f"
     },
     "evidence/game-latents.npz": {
-      "bytes": 209021,
-      "sha256": "827314a13e08c5998c2269567dfe6862e14e64516a65ddf8555d5ae37149b1e8"
+      "bytes": 66175,
+      "sha256": "8d0869222511baaf8ed00090cf779caca8f1d4bb48d89b7233c947a6c019552c"
     },
     "evidence/game.pgn": {
       "bytes": 722,
@@ -32,60 +31,56 @@
       "sha256": "fd697543cb32f9c9c03f3b592c0866d35e9f2ec22769e8d86e5c81b2b497096f"
     },
     "evidence/geometry.json": {
-      "bytes": 783,
-      "sha256": "55c1b8c73334db195cf83ebd456b82dfb08a1d4d9eed6c11eaefc652e5604954"
+      "bytes": 1343,
+      "sha256": "c619a0a19f690c827ba6dbcd9e5b4280c5f250a7ac05c8a789fe93dd5c65e7ce"
     },
-    "evidence/pilot-best.json": {
-      "bytes": 1205356,
-      "sha256": "63cbd840d139cca992db14001ca2b3b1be584cba27694f1a0de5e21ef7765bdc"
+    "figures/game-pc12.png": {
+      "bytes": 157477,
+      "sha256": "bad834dfe30ff7554b1c3d219bbfb80e249f962214be153286b42c6f715bb669"
     },
-    "evidence/pilot-initial.json": {
-      "bytes": 1397144,
-      "sha256": "c98911cd26967e990f0f89aafa364d99e6076c832d037c54571a46ccfbd403f3"
+    "figures/game-pc34.png": {
+      "bytes": 245676,
+      "sha256": "dba281b169e6da786a6f24df041a4b7fadb8fec6dda582b8565b0977fa6b3cd1"
     },
-    "evidence/pilot.json": {
-      "bytes": 28954,
-      "sha256": "1cf027d2f140ac556c02b5608e7fae8aa04ce8d49fbf3c7bf834042dc440ceeb"
-    },
-    "site/assets/dynamics.png": {
-      "bytes": 275396,
-      "sha256": "180c9312b693632cf3b2a9652ea22ddd7c638ab21743c7a2e935ec391c71fa4d"
-    },
-    "site/assets/game-path-dynamics.png": {
-      "bytes": 118919,
-      "sha256": "d26a616950d777da14d6355c9ab9fde30b5262ef6c7ee6498ea9a5a2777a5a9b"
-    },
-    "site/assets/knight-draft.png": {
+    "figures/knight.png": {
       "bytes": 1499449,
       "sha256": "0927143a108c1f945dc0acd996b0c23d63058c0b3349d402c4353bdbeeda50c2"
     },
-    "site/assets/mate-plane-paths.png": {
-      "bytes": 726340,
-      "sha256": "7246dfb75d5d2f7abbbd7079fae2e9a5c7427abdcbeee9f8815a6afe6b6de149"
+    "figures/model.png": {
+      "bytes": 183218,
+      "sha256": "51dcf27763c55dd8969b8c16be4c040ba16b71238b76f6616e79f6e3c71bb24b"
     },
-    "site/assets/probe-vector.png": {
-      "bytes": 75215,
-      "sha256": "c258967bc86a1e3a408b27930d24ff4c84904fc20a1edbc4e41f33b7aab1b176"
+    "figures/probe-directions.png": {
+      "bytes": 97606,
+      "sha256": "dee4864d47bae218a809a67738630876f967e961f3158069ef3200ffd33f154d"
     },
-    "site/demo/MODEL.md": {
+    "demo/README.md": {
       "bytes": 1583,
-      "sha256": "7256003e554b8fc841a298d2b33d93557ef032f32e76584fe529e2d0431dd39c"
+      "sha256": "0de25dc90dae0f89c959e49cbfbf8e3691ee927445ba3ced032cf13d09cefc7c"
     },
-    "site/demo/episode-one.onnx": {
-      "bytes": 5844996,
-      "sha256": "c2ecdbf9644b1e25e473c752913d614f8edd170bd7f37166daf82bde4282baf5"
+    "licenses/chess.LICENSE": {
+      "bytes": 1315,
+      "sha256": "0b3a3c2b4432a26bb18f9d06f5bba4de015bcc980306b7db28b06025495e2186"
     },
-    "site/demo/game.js": {
-      "bytes": 5013,
-      "sha256": "c5e13964165ac1e1a523f3fc3d74219316718591585e2b66f2a007f56a3f85a5"
+    "licenses/onnxruntime.LICENSE": {
+      "bytes": 1073,
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
     },
-    "site/demo/inference.js": {
-      "bytes": 3008,
-      "sha256": "e97656039ff1d2b87e135229a8d8f85d63784e387f7a9154b6651c606ef3c18d"
+    "chapters/01-a-first-model.md": {
+      "bytes": 10342,
+      "sha256": "483a3fbb72c35c908c8d37de88ec1752b135f74e245ede5ee85424b7b69d7dbd"
     },
-    "site/demo/worker.js": {
-      "bytes": 544,
-      "sha256": "5a1601110f64db8cff4940ce2e4a9c5e1014e09e3c9406e8132eb001539ba511"
+    "demo/index.html": {
+      "bytes": 24483621,
+      "sha256": "bf650f4590948ed1c767f559e1bd08f92abb181b724d1d0e4db8a7eec1db1421"
     }
-  }
+  },
+  "delivery": {
+    "demo": "demo/index.html",
+    "format": "self-contained HTML",
+    "runtime": "browser",
+    "url": "https://chessjepa-demo.onrender.com"
+  },
+  "chapter_one_frozen_encoder_sha256": "07a2e2380a6ac9fca2aefaa531175e052bbea25c8199b096522baa242eb50deb",
+  "geometry_checkpoint_sha256": "98cb934ad13a21d9f14df2ecdf29c8f800896be1d031dc46d1d5c547ddf6a4bf"
 }

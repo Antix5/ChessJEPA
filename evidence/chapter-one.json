@@ -1,5 +1,5 @@
 {
-  "model": "episode-one",
+  "model": "playable-mate-supervised-model",
   "selected_update": 1750,
   "validation_total": 0.3201490033036197,
   "mate_policies": {
@@ -139,5 +139,17 @@
       65,
       85
     ]
+  },
+  "elo_calculation": {
+    "opponent_ratings": "Fixed results of the earlier local calibration. Original calibration games were not retained.",
+    "expected_score_per_game": "1 / (1 + 10 ** ((opponent_elo - model_elo) / 400))",
+    "fit": "Choose model Elo so the sum of expected points over 16 games per opponent equals observed total points.",
+    "rating_uncertainty": "Paired opening bootstrap holds opponent anchors fixed.",
+    "bootstrap": {
+      "resamples": 20000,
+      "seed": 767187,
+      "unit": "Opening block, paired across playing rules",
+      "interval": "Nearest 2.5th and 97.5th percentiles"
+    }
   }
 }

@@ -1,39 +1,49 @@
 {
-  "model": "episode-two",
+  "model": "later-mate-supervised-model",
   "inspected_update": 3101,
   "checkpoint_sha256": "98cb934ad13a21d9f14df2ecdf29c8f800896be1d031dc46d1d5c547ddf6a4bf",
-  "boards": 384,
-  "camp_views": 768,
-  "sampling_seed": 43491,
-  "top_two_variance": 0.9355,
-  "third_variance": 0.057,
-  "fourth_variance": 0.0055,
-  "probe_variance_share": [
-    0.1857,
-    0.4402,
-    0.3692
+  "reference": {
+    "boards": 384,
+    "camp_views": 768,
+    "sampling_seed": 43491,
+    "method": "One board per eligible validation game; both camp views; one centered PCA frame."
+  },
+  "pca_basis_storage": "Rows are principal directions. Coordinates = (latent - mean) @ pca_basis.T.",
+  "variance_fraction": [
+    0.6724582019128192,
+    0.2630204483253102,
+    0.05699705981655904,
+    0.0055117123963180584
   ],
-  "probe_pc3_pc4_squared_norm_share": 0.9217,
+  "raw_probe_variance_fraction": [
+    0.14432769316020003,
+    0.04138918874689299,
+    0.4401751456970436,
+    0.3691992620905689
+  ],
+  "probe_pc3_pc4_squared_norm_share": 0.9216882217351006,
   "castling_pc_variance_explained": [
-    0.9968,
-    0.9938
+    0.9967522204479436,
+    0.9938437579492639
   ],
-  "mean_absolute_castling_probe_change": 1.54,
-  "castling_control_boards": 161,
-  "turn_vector_norm": 0.21348454,
-  "reversals": {
-    "old": [
-      54,
-      54
-    ],
-    "old_without_turn_vector": [
-      23,
-      28
-    ],
-    "pilot": [
-      13,
-      9
+  "rights_removal_control": {
+    "boards": 161,
+    "mean_absolute_raw_probe_change": 1.5374454471208825,
+    "pieces_fixed": true,
+    "meaning": "Model sensitivity, not measured true mate distance."
+  },
+  "game": {
+    "url": "https://lichess.org/vcjk66t6",
+    "plies": 56,
+    "result": "0-1",
+    "rights_change_plies": [
+      18,
+      33
     ]
   },
-  "comparison_game_plies": 56
+  "files": {
+    "reference": "geometry-latents.npz",
+    "game": "game-latents.npz",
+    "moves": "game.pgn"
+  }
 }
