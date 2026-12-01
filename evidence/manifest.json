@@ -67,12 +67,12 @@
       "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
     },
     "chapters/01-a-first-model.md": {
-      "bytes": 10342,
-      "sha256": "483a3fbb72c35c908c8d37de88ec1752b135f74e245ede5ee85424b7b69d7dbd"
+      "bytes": 10339,
+      "sha256": "f5efc48e728e473308b3abc7054c7c03cd792aabd6d0e299fbdbca5a46fe27a3"
     },
     "demo/index.html": {
-      "bytes": 24483621,
-      "sha256": "bf650f4590948ed1c767f559e1bd08f92abb181b724d1d0e4db8a7eec1db1421"
+      "bytes": 24483606,
+      "sha256": "63c0ccdb55f9c37b2235c89779a294fa6bee5faa8789042823976bb769f401cb"
     }
   },
   "delivery": {

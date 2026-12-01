@@ -8,4 +8,4 @@ Each chapter presents one experiment: its model, playing results, and latent-spa
 
 ## Chapters
 
-1. [Chapter 1 — Building a model you can play](chapters/01-a-first-model.md) · [♟️ Play the model](https://chessjepa-demo.onrender.com)
+1. [Chapter 1: Building a model you can play](chapters/01-a-first-model.md) · [♟️ Play the model](https://chessjepa-demo.onrender.com)

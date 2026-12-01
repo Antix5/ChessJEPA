@@ -1,4 +1,4 @@
-# Chapter 1 — Building a model you can play
+# Chapter 1: Building a model you can play
 
 ## Introduction
 
